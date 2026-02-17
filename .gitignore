@@ -6,10 +6,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # Environment variables
-.env
-.env.local
-.env.development
-.env.production
 .env.*.local
 
 # Firebase service account files
@@ -25,7 +21,6 @@ node_modules/
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -33,3 +28,4 @@ Thumbs.db
 # Build
 dist/
 build/
+config.bat
